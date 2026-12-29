@@ -413,6 +413,7 @@ Shopify Fall '26 Edition: https://www.shopify.com/news/fall-26-edition-merchant
 https://codeelevatorsolutions.com/blog/how-custom-shopify-development-can-increase-online-store-performance/
 https://codeelevatorsolutions.com/blog/shopify-development-trends-to-watch-in-2027-whats-changing/
 https://codeelevatorsolutions.com/blog/shopify-automation-in-2027-tasks-every-ecommerce-business-should-automate/
+https://codeelevatorsolutions.com/blog/common-shopify-website-development-mistakes-and-how-to-avoid-them/
 
 Conclusion
 
